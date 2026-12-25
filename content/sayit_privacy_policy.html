@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Privacy Policy | SAYIT</title>
+
+    <meta name="description" content="Learn how SAYIT by Lodmatics collects, uses, stores and protects your personal information.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f3f1e9">
+
+    <link rel="canonical" href="https://sayit.lodmatics.com/privacy.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="SAYIT">
+    <meta property="og:title" content="Privacy Policy | SAYIT">
+    <meta property="og:description" content="Understand your privacy and anonymity on SAYIT.">
+    <meta property="og:url" content="https://sayit.lodmatics.com/privacy.html">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Privacy Policy | SAYIT">
+    <meta name="twitter:description" content="Understand your privacy and anonymity on SAYIT.">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #f3f1e9;
+            --fg: #20251f;
+            --muted: #50564b;
+            --border: #b8b9ad;
+            --accent: #d54a26;
+            --header-height: 78px;
+        }
+
+        html {
+            scroll-padding-top: calc(var(--header-height) + 20px);
+        }
+
+        body {
+            margin: 0;
+            padding-top: var(--header-height);
+            background: var(--bg);
+            color: var(--fg);
+            font: 16px/1.6 Arial, Helvetica, sans-serif;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .shell {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 5%;
+        }
+
+        /* Navigation */
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: var(--header-height);
+            z-index: 1000;
+            background: var(--bg);
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: 900;
+            letter-spacing: -2px;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            font-size: 14px;
+        }
+
+        .nav a:hover,
+        .link:hover {
+            color: var(--accent);
+        }
+
+        a:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 4px;
+        }
+
+        /* Page introduction */
+
+        .page-intro {
+            padding: 75px 0 45px;
+        }
+
+        .index {
+            font: 12px/1.4 monospace;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+        }
+
+        h1 {
+            font-size: clamp(52px, 10vw, 136px);
+            line-height: .92;
+            letter-spacing: -.075em;
+            margin: 26px 0 28px;
+            font-weight: 800;
+        }
+
+        .page-intro p {
+            font-size: clamp(18px, 2.4vw, 24px);
+            max-width: 700px;
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .date {
+            display: inline-block;
+            margin-top: 22px;
+            color: var(--muted);
+            font: 12px/1.4 monospace;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Policy sections */
+
+        .detail {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 32px;
+            padding: 36px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .section-number {
+            display: block;
+            font: 12px/1.4 monospace;
+            color: var(--muted);
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        h2 {
+            font-size: clamp(28px, 4vw, 48px);
+            line-height: 1;
+            letter-spacing: -.055em;
+            margin: 0;
+        }
+
+        .content {
+            max-width: 720px;
+            color: var(--muted);
+            font-size: 18px;
+        }
+
+        .content p {
+            margin: 0 0 16px;
+        }
+
+        .content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .content ul {
+            padding-left: 22px;
+            margin: 12px 0;
+        }
+
+        .content li {
+            margin-bottom: 10px;
+        }
+
+        .content strong {
+            color: var(--fg);
+        }
+
+        .content a {
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .notice {
+            background: var(--fg);
+            color: var(--bg);
+            padding: 24px;
+            margin-bottom: 20px;
+        }
+
+        .notice strong {
+            color: var(--bg);
+        }
+
+        /* Contact section */
+
+        .contact {
+            background: var(--fg);
+            color: var(--bg);
+            padding: 48px 0;
+        }
+
+        .contact h2 {
+            font-size: clamp(36px, 6vw, 72px);
+            margin: 12px 0;
+        }
+
+        .contact p {
+            color: #c7c9bc;
+        }
+
+        .link {
+            display: inline-block;
+            border-bottom: 2px solid currentColor;
+            padding: 8px 0;
+            font-weight: bold;
+        }
+
+        footer {
+            padding: 22px 0;
+            font: 12px monospace;
+            color: var(--muted);
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* Mobile */
+
+        @media (max-width: 650px) {
+            :root {
+                --header-height: 64px;
+            }
+
+            .logo {
+                font-size: 25px;
+            }
+
+            .nav {
+                gap: 14px;
+                font-size: 13px;
+            }
+
+            .page-intro {
+                padding: 42px 0 28px;
+            }
+
+            .detail {
+                grid-template-columns: 1fr;
+                gap: 16px;
+                padding: 26px 0;
+            }
+
+            .content {
+                font-size: 16px;
+            }
+
+            .notice {
+                padding: 18px;
+            }
+
+            .contact {
+                padding: 32px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="shell">
+        <a class="logo" href="index.html">SAYIT.</a>
+
+        <div class="nav">
+            <a href="index.html">Home</a>
+            <a href="https://lodmatics.com">Lodmatics ↗</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <div class="shell page-intro">
+        <div class="index">SAYIT / Legal</div>
+
+        <h1>Privacy<br>Policy.</h1>
+
+        <p>
+            Your privacy matters. Learn how SAYIT handles
+            your information and what anonymity means
+            when using the platform.
+        </p>
+
+        <span class="date">
+            Effective date: 23 December 2026
+        </span>
+    </div>
+
+    <section class="shell">
+
+        <div class="detail">
+            <div>
+                <span class="section-number">01 /</span>
+                <h2>Introduction</h2>
+            </div>
+
+            <div class="content">
+                <p>
+                    SAYIT is an anonymous messaging platform
+                    operated by Lodmatics, an independent
+                    technology studio based in South Africa.
+                </p>
+
+                <p>
+                    This Privacy Policy explains how we collect,
+                    use, store and protect information when you
+                    access or use SAYIT.
+                </p>
+            </div>
+        </div>
+
+        <div class="detail">
+            <div>
+                <span class="section-number">02 /</span>
+                <h2>Anonymity</h2>
+            </div>
+
+            <div class="content">
+                <div class="notice">
+                    <strong>Important:</strong>
+                    Anonymous to the recipient does not
+                    necessarily mean anonymous to SAYIT.
+                </div>
+
+                <p>
+                    Your identity is not displayed to the
+                    recipient when you send an anonymous message.
+                </p>
+
+                <p>
+                    However, messages sent while signed in may
+                    be associated with your account internally.
+                    The platform operator may access this
+                    information when necessary to investigate
+                    abuse, prevent spam or maintain security.
+                </p>
+
+                <p>
+                    Recipients may also copy, screenshot or
+                    share messages outside the platform.
+                </p>
+            </div>
+        </div>
+
+        <div class="detail">
+            <div>
+                <span class="section-number">03 /</span>
+                <h2>Information collected</h2>
+            </div>
+
+            <div class="content">
+                <ul>
+                    <li>
+                        <strong>Account information:</strong>
+                        Username, account ID and authentication
+                        information.
+                    </li>
+
+                    <li>
+                        <strong>Messages:</strong>
+                        Message content, recipient information,
+                        sender account association where
+                        applicable, and timestamps.
+                    </li>
+
+                    <li>
+                        <strong>Session information:</strong>
+                        Session identifiers used to maintain
+                        authentication.
+                    </li>
+
+                    <li>
+                        <strong>Technical information:</strong>
+                        IP addresses, browser information,
+                        device information and request logs
+                        where collected by our infrastructure.
+                    </li>
+
+                    <li>
+                        <strong>Notification information:</strong>
+                        Push notification subscription details
+                        when notifications are enabled.
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="detail">
+            <div>
+                <span class="section-number">04 /</span>
+                <h2>How information is used</h2>
+            </div>
+
+            <div class="content">
+                <p>Information may be used to:</p>
+
+                <ul>
+                    <li>Deliver anonymous messages.</li>
+                    <li>Create and manage user accounts.</li>
+                    <li>Maintain secure authentication.</li>
+                    <li>Prevent spam and harassment.</li>
+                    <li>Enforce rate limits.</li>
+                    <li>Deliver push notifications.</li>
+                    <li>Investigate technical problems.</li>
+                    <li>Comply with legal obligations.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="detail">
+            <div>
+                <span class="section-number">05 /</span>
+                <h2>Information sharing</h2>
+            </div>
+
+            <div class="content">
+                <p>
+                    We do not sell your personal information.
+                </p>
+
+                <p>
+                    Message recipients can read messages
+                    addressed to them, but your account identity
+                    is not displayed with anonymous messages.
+                </p>
+
+                <p>
+                    The SAYIT operator may access stored
+                    messages and associated records when
+                    necessary to operate the service,
+                    investigate abuse or comply with lawful
+                    requests.
+                </p>
+
+                <p>
+                    SAYIT uses third-party infrastructure,
+                    including Cloudflare, to host and process
+                    information. Data may be processed outside
+                    South Africa, subject to applicable legal
+                    safeguards.
+                </p>
+            </div>
+        </div>
+
+        <div class="detail">
+            <div>
+                <span class="section-number">06 /</span>
+                <h2>Cookies & storage</h2>
+            </div>
+
+            <div class="content">
+                <p>
+                    SAYIT may use cookies and browser storage
+                    to maintain sessions, keep you signed in
+                    and remember preferences.
+                </p>
+
+                <p>
+                    You can clear this information through
+                    your browser settings. Doing so may sign
+                    you out or reset your preferences.
+                </p>
+            </div>
+        </div>
+
+        <div class="detail">
+            <div>
+                <span class="section-number">07 /</span>
+                <h2>Data retention</h2>
+            </div>
+
+            <div class="content">
+                <p>
+                    We retain personal information only for
+                    as long as reasonably necessary to operate
+                    the platform, maintain security, investigate
+                    abuse and comply with legal obligations.
+                </p>
+
+                <p>
+                    Certain information may remain in backups
+                    or security records for a limited period
+                    following deletion, where applicable.
+                </p>
+            </div>
+        </div>
+
+        <div class="detail">
+            <div>
+                <span class="section-number">08 /</span>
+                <h2>Data security</h2>
+            </div>
+
+            <div class="content">
+                <p>
+                    We take reasonable technical and
+                    organisational measures to protect your
+                    information against unauthorised access,
+                    disclosure, alteration and loss.
+                </p>
+
+                <p>
+                    However, no online service can guarantee
+                    absolute security.
+                </p>
+            </div>
+        </div>
+
+        <div class="detail">
+            <div>
+                <span class="section-number">09 /</span>
+                <h2>Your rights</h2>
+            </div>
+
+            <div class="content">
+                <p>
+                    Under South Africa's Protection of Personal
+                    Information Act (POPIA), you may have the
+                    right to:
+                </p>
+
+                <ul>
+                    <li>Access your personal information.</li>
+                    <li>Request correction of inaccurate data.</li>
+                    <li>Request deletion of personal information.</li>
+                    <li>Object to certain processing activities.</li>
+                    <li>Withdraw consent where applicable.</li>
+                </ul>
+
+                <p>
+                    These rights are subject to applicable
+                    legal conditions and exceptions. We may
+                    require identity verification before
+                    processing a request.
+                </p>
+
+                <p>
+                    You may also lodge a complaint with the
+                    <a href="https://inforegulator.org.za/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Information Regulator of South Africa ↗
+                    </a>.
+                </p>
+            </div>
+        </div>
+
+        <div class="detail">
+            <div>
+                <span class="section-number">10 /</span>
+                <h2>Children's privacy</h2>
+            </div>
+
+            <div class="content">
+                <p>
+                    We take children's privacy seriously.
+                    Personal information relating to children
+                    may only be processed where permitted
+                    by applicable law.
+                </p>
+            </div>
+        </div>
+
+        <div class="detail">
+            <div>
+                <span class="section-number">11 /</span>
+                <h2>Policy changes</h2>
+            </div>
+
+            <div class="content">
+                <p>
+                    We may update this Privacy Policy from
+                    time to time.
+                </p>
+
+                <p>
+                    Changes will be published on this page
+                    with an updated effective date. Where
+                    appropriate, reasonable steps will be
+                    taken to notify users of material changes.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="contact">
+        <div class="shell">
+            <div class="index">Privacy enquiries</div>
+
+            <h2>Get in touch.</h2>
+
+            <p>
+                For privacy questions, complaints or
+                personal information requests.
+            </p>
+
+            <a class="link"
+               href="mailto:info@lodmatics.com?subject=SAYIT%20Privacy%20Request">
+                Email Lodmatics ↗
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="shell footer-inner">
+        <span>© 2026 SAYIT by Lodmatics</span>
+        <a href="https://lodmatics.com">Lodmatics ↗</a>
+    </div>
+</footer>
+
+</body>
+</html>
